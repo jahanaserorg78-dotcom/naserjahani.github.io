@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فانتزی لیگ برتر ایران</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- React and ReactDOM -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+<body class="bg-gray-900 text-white p-4">
+  <div id="root"></div>
+
+  <script type="text/javascript">
+    const e = React.createElement;
+
+    function App() {
+      return e('div', { className: 'text-center' }, 
+        e('h1', { className: 'text-3xl font-bold mb-4' }, 'فانتزی لیگ برتر ایران'),
+        e('p', null, 'به نسخه ساده شده سایت خوش آمدید!'),
+        e('button', { 
+          className: 'mt-4 px-4 py-2 bg-blue-500 hover:bg-blue-700 rounded',
+          onClick: () => alert('تیم شما ذخیره شد!')
+        }, 'ذخیره تیم')
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(e(App));
+  </script>
+</body>
+</html>
